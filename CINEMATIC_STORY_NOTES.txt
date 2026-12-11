@@ -1,0 +1,20 @@
+RPB v23.3 — CINEMATIC STORY REWORK
+
+The story layer now renders as actual real-time 2D animation on HTML5 Canvas.
+
+Core shots:
+- Prologue: ship flight, asteroid impact, explosion particles, Traveler drift, Lucifraud shadow arrival, Robert eye.
+- Trailer pages: animated world backgrounds, portals, parallax, moving characters and shadows, travel/departure shots.
+- Dialogue pages: animated character staging with camera-shot cycling and idle motion; dialogue remains a subtitle layer, not the scene itself.
+- Finale: all-shadow ensemble, Traveler focus, Robert eye / confrontation, six-sun return atmosphere.
+
+Input:
+- ENTER / SPACE: finish typing, then advance.
+- ESC: skip the entire story beat.
+- Settings: "Сюжет всегда при входе".
+
+No image assets are required for the cinematic renderer; visuals are generated in real time from Canvas primitives, particles, gradients and animation timelines. This keeps the cinematic layer self-contained and avoids additional asset-loading failure points.
+
+
+v23.5 TIMELINE FIX
+First four world beats were rewritten to match the requested order: Peter defeated -> Zazerkalie -> Sae interception -> Blue Lock challenge -> after Sae victory -> Myts -> Lucifraud. Existing saves replay world1-world4 once via storyProgress.revision=2.

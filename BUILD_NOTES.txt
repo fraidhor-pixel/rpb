@@ -1,0 +1,1 @@
+v24.5 — optional Robert AI via RouterAI/DeepSeek. AI is disabled by default, configured in admin panel, key is stored locally outside save slots.

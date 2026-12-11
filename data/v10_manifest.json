@@ -1,0 +1,177 @@
+{
+  "worlds": [
+    [
+      "🌲",
+      "Боровая роща",
+      "Лес, где всё начинается."
+    ],
+    [
+      "🍕",
+      "ФНАСТ ПИЦЦЕРИЯ",
+      "Неон, сцена и огромный ковш."
+    ],
+    [
+      "🪞",
+      "Зазеркальная роща",
+      "Перевёрнутые правила и зеркальные линии."
+    ],
+    [
+      "⚽",
+      "Стадион Блю Лок",
+      "Мячи, линии и спортивный хаос."
+    ],
+    [
+      "🔥",
+      "МЫЦ",
+      "Адская финальная глава первой части."
+    ],
+    [
+      "🌌",
+      "ПЛАНЕТА КОСМИЧЕСКИХ ЛЕСБИЯНОК",
+      "Космический лес с порталами и меняющимися орбитами."
+    ],
+    [
+      "⬛",
+      "ИЗМЕРЕНИЕ СКУЛЛИКОВ",
+      "Пространство, где щиты, отражения и клетки постоянно перестраиваются."
+    ],
+    [
+      "🪩",
+      "ДИСКО МИР",
+      "Рейв-эпоха: музыка меняет способности целой стаи."
+    ],
+    [
+      "⛏️",
+      "МАЙНКРАФТ ФНАСТ ВАНИЛА",
+      "Квадратный мир ресурсов, высоты и взрывов."
+    ],
+    [
+      "🛃",
+      "ТАМОЖНЯ МЕЖПРОСТРАНСТВЕННАЯ",
+      "Переходы между мирами под контролем правил таможни."
+    ],
+    [
+      "🥩",
+      "МЯСО",
+      "Жуткий зелёный мир мяса, луж и мутировавших врагов."
+    ],
+    [
+      "🌑",
+      "ДАРК ФЭНТЕЗИ",
+      "Ночное королевство, магия и рыцари."
+    ],
+    [
+      "🗺️",
+      "МИР ГЕНШИН ИМПАКТ",
+      "Стихийные линии, статусы и резкие смены поля."
+    ],
+    [
+      "🧪",
+      "МИР НАУЧНЫХ МУРАВЬЁВ",
+      "Чёрно-белый научный мир с неузнаваемыми врагами."
+    ],
+    [
+      "👽",
+      "РЕАЛЬНОСТЬ РОБЕРТА",
+      "Финальная реальность. Здесь сходятся все правила игры."
+    ]
+  ],
+  "newCharacters": [
+    "yarik",
+    "vietnam",
+    "megakopilka",
+    "glavglav",
+    "samsa",
+    "letopis",
+    "trikmobile",
+    "kirpich",
+    "glovefreid",
+    "zavod",
+    "ice_lulya",
+    "prostrel",
+    "saharoza",
+    "smololaz",
+    "griboed",
+    "michaelkaiser",
+    "brotacho",
+    "snedzhik",
+    "kolobot",
+    "kuronaranz",
+    "hologram",
+    "igorround",
+    "zhimasik",
+    "sukhar",
+    "hellhammer",
+    "freidjor",
+    "skubzik",
+    "mne_normal",
+    "shkurka",
+    "hiyoriyo",
+    "solyanovo"
+  ],
+  "newEnemies": [
+    "interboar",
+    "armored2",
+    "fatboar",
+    "demonboar",
+    "chickenherd",
+    "chicken",
+    "propane",
+    "piano",
+    "barrelboar",
+    "barrelborn",
+    "skullboar",
+    "skubzikboar",
+    "shkubzboar",
+    "furyboar",
+    "roboboar",
+    "robogun",
+    "roboparty",
+    "robofat",
+    "roboplayer",
+    "robospider",
+    "cubeboar",
+    "diamondboar",
+    "fearboar",
+    "meatboar",
+    "mutantbeetle",
+    "poisonboar",
+    "uglyboar",
+    "littledragon",
+    "jokerboar",
+    "roofjumper",
+    "rollerboar",
+    "makanboar",
+    "micboar",
+    "dancerboar",
+    "boomboxboar",
+    "darkknight",
+    "wizardboar",
+    "scientistboar",
+    "antboar",
+    "boar303",
+    "entityboar",
+    "smile303",
+    "aintboar",
+    "notfoundboar",
+    "scaryboar"
+  ],
+  "newBosses": [
+    "fat_queen",
+    "cube_c137",
+    "disco_ball_event",
+    "verity",
+    "pacman_os",
+    "hercules_beetle",
+    "controlled_dragon",
+    "dottore",
+    "scientific_ant",
+    "robert_great"
+  ],
+  "miniBosses": [
+    "kubert",
+    "nubar",
+    "artem",
+    "khach"
+  ]
+}

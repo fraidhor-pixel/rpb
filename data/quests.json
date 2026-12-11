@@ -1,0 +1,29 @@
+[
+  {
+    "id": "win_one",
+    "title": "Первый урожай",
+    "description": "Победи 1 сюжетный уровень.",
+    "type": "levels",
+    "goal": 1,
+    "rewardCoins": 80,
+    "rewardChest": 1
+  },
+  {
+    "id": "boar_bouncer",
+    "title": "Боровы, на выход!",
+    "description": "Уничтожь 25 боровых.",
+    "type": "kills",
+    "goal": 25,
+    "rewardCoins": 120,
+    "rewardChest": 0
+  },
+  {
+    "id": "power_trip",
+    "title": "Сила монет",
+    "description": "Используй 2 мгновенные способности.",
+    "type": "powers",
+    "goal": 2,
+    "rewardCoins": 70,
+    "rewardChest": 1
+  }
+]
